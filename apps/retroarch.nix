@@ -34,14 +34,16 @@
             audio_driver = "pipewire";
             audio_fastforward_mute = "true";
             audio_volume = "-15";
+            camera_driver = "null";
             content_show_add_entry = "1";
             content_show_contentless_cores = "0";
             content_show_explore = "false";
             content_show_favorites = "false";
             content_show_images = "false";
-            # content_show_netplay = "false";
+            content_show_playlists = "false";
             content_show_video = "false";
             core_info_cache_enable = "false";
+            desktop_menu_enable = "false";
             input_close_content_btn = "11"; # Start
             input_driver = "wayland";
             input_enable_hotkey_btn = "10"; # Select
@@ -54,6 +56,7 @@
             input_toggle_slowmotion_axis = "+5"; # Left Trigger
             menu_core_enable = "false";
             menu_left_thumbnails = "1";
+            menu_show_core_updater = "false";
             menu_show_dump_disc = "false";
             menu_show_help = "false";
             menu_show_latency = "false";
@@ -63,7 +66,10 @@
             menu_show_overlays = "false";
             menu_show_rewind = "false";
             menu_timedate_style = "25";
+            microphone_driver = "pipewire";
+            midi_driver = "null";
             netplay_nickname = "iBurley";
+            netplay_use_mitm_server = "true";
             ozone_menu_color_theme = "11";
             ozone_sort_after_truncate_playlist_name = "true";
             ozone_thumbnail_scale_factor = "2";
@@ -72,6 +78,7 @@
             quick_menu_show_cheats = "false";
             quick_menu_show_reset_core_association = "false";
             quick_menu_show_save_content_dir_overrides = "false";
+            quick_menu_show_set_core_association = "false";
             quick_menu_show_start_recording = "false";
             quick_menu_show_start_streaming = "false";
             quick_menu_show_take_screenshot = "false";
@@ -84,6 +91,7 @@
             settings_show_accessibility = "false";
             settings_show_achievements = "false";
             settings_show_ai_service = "false";
+            settings_show_core = "false";
             settings_show_directory = "false";
             settings_show_frame_throttle = "false";
             settings_show_latency = "false";
@@ -92,8 +100,10 @@
             settings_show_onscreen_display = "false";
             settings_show_power_management = "false";
             settings_show_recording = "false";
+            settings_show_saving = "false";
             settings_show_user = "false";
             system_directory = "/mnt/Games/RetroArch/system";
+            ui_companion_start_on_boot = "false";
             video_driver = "vulkan";
             video_fullscreen = "true";
             video_refresh_rate = "144";
