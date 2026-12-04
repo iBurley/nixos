@@ -18,13 +18,14 @@
 
     environment.systemPackages =
       (with pkgs; [
+        (bottles.override { removeWarningPopup = true; })
         file-roller
         fragments
         gnome-boxes
         newsflash
       ])
       ++ (with pkgs-unstable; [
-        (bottles.override { removeWarningPopup = true; })
+        # unstable packages here
       ]);
 
     services.desktopManager.gnome.enable = true;
