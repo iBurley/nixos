@@ -97,6 +97,33 @@ in
           };
           "org/gnome/mutter/wayland/keybindings".restore-shortcuts = [ ];
           "org/gnome/nautilus/icon-view".default-zoom-level = "small-plus";
+          "org/gnome/settings-daemon/global-shortcuts".applications = [
+            "discord"
+          ];
+
+          "org/gnome/settings-daemon/global-shortcuts/discord".shortcuts = with lib.hm.gvariant; [
+            (mkTuple [
+              "discord-push-to-talk"
+              [
+                (mkDictionaryEntry [
+                  "shortcuts"
+                  (mkVariant (
+                    mkArray type.string [
+                      "F24"
+                      "<Shift>F24"
+                      "<Control>F24"
+                      "<Alt>F24"
+                      "<Control><Shift>F24"
+                    ]
+                  ))
+                ])
+                (mkDictionaryEntry [
+                  "description"
+                  (mkVariant "Push to Talk (Normal)")
+                ])
+              ]
+            ])
+          ];
           "org/gnome/settings-daemon/plugins/media-keys" = {
             help = [ ];
             magnifier = [ ];
