@@ -100,7 +100,6 @@ in
           "org/gnome/settings-daemon/global-shortcuts".applications = [
             "discord"
           ];
-
           "org/gnome/settings-daemon/global-shortcuts/discord".shortcuts = with lib.hm.gvariant; [
             (mkTuple [
               "discord-push-to-talk"
