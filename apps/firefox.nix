@@ -12,10 +12,7 @@
         AIControls.Default.Value = "blocked";
         AutofillAddressEnabled = false;
         AutofillCreditCardEnabled = false;
-        BrowserDataBackup = {
-          AllowBackup = false;
-          AllowRestore = false;
-        };
+        BrowserDataBackup = false;
         CaptivePortal = false;
         Cookies.Behavior = "reject-tracker-and-partition-foreign";
         DisableBuiltinPDFViewer = true;
@@ -76,6 +73,7 @@
           SponsoredTopSites = false;
           Stories = false;
           TopSites = true;
+          Widgets.Enabled = false;
         };
         FirefoxSuggest = {
           ImproveSuggest = false;
