@@ -7,6 +7,10 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote/v1.2.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -18,6 +22,7 @@
       nixpkgs,
       nixpkgs-unstable,
       home-manager,
+      lanzaboote,
       spicetify-nix,
       ...
     }@inputs:
@@ -34,6 +39,22 @@
         specialArgs = { inherit inputs pkgs-unstable; };
         modules = [
           ./hosts/desktop
+          lanzaboote.nixosModules.lanzaboote
+          ({ pkgs, lib, ... }: {
+            environment.systemPackages = [
+              pkgs.sbctl
+            ];
+            boot.loader.systemd-boot.enable = lib.mkForce false;
+            boot.lanzaboote = {
+              enable = true;
+              autoEnrollKeys = {
+                enable = true;
+                autoReboot = true;
+              };
+              autoGenerateKeys.enable = true;
+              pkiBundle = "/var/lib/sbctl";
+            };
+          })
           spicetify-nix.nixosModules.default
           home-manager.nixosModules.home-manager
           {
