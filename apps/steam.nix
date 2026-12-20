@@ -35,6 +35,7 @@
     programs.steam = {
       enable = true;
       extraCompatPackages = with pkgs; [ proton-ge-bin ];
+      package = pkgs.steamWithMillennium;
     };
 
     users.users.iburley.extraGroups = [
