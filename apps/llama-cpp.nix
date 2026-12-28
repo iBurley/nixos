@@ -15,7 +15,6 @@
     services.llama-cpp = {
       enable = true;
       package = pkgs-unstable.llama-cpp-vulkan;
-
       settings.models-preset = (pkgs.formats.ini { }).generate "models-preset.ini" {
         "Qwen4-35B-A3B-UD-Q4_K_XL" = {
           model = "/var/lib/llama-cpp/models/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf";
