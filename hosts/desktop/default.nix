@@ -8,7 +8,7 @@
   ];
 
   apps.firefox.enable = true;
-  # apps.llama-cpp.enable = true;
+  apps.llama-cpp.enable = true;
   apps.mpv.enable = true;
   apps.neovim.enable = true;
   # apps.ollama.enable = true;
