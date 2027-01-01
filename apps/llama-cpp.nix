@@ -18,7 +18,7 @@
       settings.models-preset = (pkgs.formats.ini { }).generate "models-preset.ini" {
         "Qwen4-35B-A3B-UD-IQ2_S" = {
           model = "/var/lib/llama-cpp/models/Qwen4-35B-A3B-UD-IQ2_S-00001-of-00002.gguf";
-          ctx-size = "16384";
+          ctx-size = "32768";
           flash-attn = "on";
           cache-type-k = "q8_0";
           cache-type-v = "q8_0";
